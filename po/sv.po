@@ -10,7 +10,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: https://github.com/mike-fabian/ibus-table/issues\n"
 "POT-Creation-Date: 2026-11-10 09:46+0100\n"
 "PO-Revision-Date: 2026-11-30 11:50+0000\n"
-"Last-Translator: Luna Jernberg <droidbittin@gmail.com>\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>\n"
 "Language-Team: Swedish <https://translate.fedoraproject.org/projects/ibus-"
 "table/app/sv/>\n"
 "Language: sv\n"
@@ -26,11 +26,11 @@ msgstr ""
 #. simplified Chinese
 #: engine/table.py:680 setup/main.py:434
 msgid "Simplified Chinese"
-msgstr "Stöd för förenklad kinesiska"
+msgstr "Förenklad kinesiska"
 
 #: engine/table.py:682
 msgid "Switch to “Simplified Chinese only”."
-msgstr "Ändra till förenklad kinesiska endast\"."
+msgstr "Växla till ”Endast förenklad kinesiska”."
 
 #. Translators: This is the menu entry to select
 #. when one wants to input only Traditonal Chinese
@@ -38,11 +38,11 @@ msgstr "Ändra till förenklad kinesiska endast\"."
 #. traditional Chinese
 #: engine/table.py:689 setup/main.py:438
 msgid "Traditional Chinese"
-msgstr "Stöd för traditionell kinesiska"
+msgstr "Traditionell kinesiska"
 
 #: engine/table.py:691
 msgid "Switch to “Traditional Chinese only”."
-msgstr "Ändra till traditionell kinesiska endast\"."
+msgstr "Växla till ”Endast traditionell kinesiska”."
 
 #. Translators: This is the menu entry to select when
 #. one wants to input both Simplified and Traditional
@@ -51,11 +51,11 @@ msgstr "Ändra till traditionell kinesiska endast\"."
 #. lists.
 #: engine/table.py:701
 msgid "Simplified Chinese first"
-msgstr "Stöd för förenklad kinesiska"
+msgstr "Förenklad kinesiska först"
 
 #: engine/table.py:703
 msgid "Switch to “Simplified Chinese before traditional”."
-msgstr "Ändra till \"Förenklad kinesiska före traditionell\"."
+msgstr "Växla till ”Förenklad kinesiska före traditionell”."
 
 #. Translators: This is the menu entry to select when
 #. one wants to input both Simplified and Traditional
@@ -64,11 +64,11 @@ msgstr "Ändra till \"Förenklad kinesiska före traditionell\"."
 #. lists.
 #: engine/table.py:713
 msgid "Traditional Chinese first"
-msgstr "Stöd för traditionell kinesiska"
+msgstr "Traditionell kinesiska först"
 
 #: engine/table.py:715
 msgid "Switch to “Traditional Chinese before simplified”."
-msgstr "Ändra till \"Traditionell kinesiska före förenklad\"."
+msgstr "Växla till ”Traditionell kinesiska före förenklad”."
 
 #. Translators: This is the menu entry to select when
 #. one wants to input both Simplified and Traditional
@@ -84,7 +84,7 @@ msgstr "Alla kinesiska tecken"
 
 #: engine/table.py:726
 msgid "Switch to “All Chinese characters”."
-msgstr "Ändra till \"Alla kinesiska tecken\"."
+msgstr "Växla till ”Alla kinesiska tecken”."
 
 #: engine/table.py:730 setup/main.py:1217
 msgid "Chinese mode"
@@ -108,7 +108,7 @@ msgstr "Kinesiska"
 
 #: engine/table.py:751
 msgid "Switch to Chinese input"
-msgstr ""
+msgstr "Växla till kinesisk inmatning"
 
 #: engine/table.py:759 engine/table.py:907 setup/main.py:985
 msgid "Direct"
@@ -116,7 +116,7 @@ msgstr "Direkt"
 
 #: engine/table.py:760
 msgid "Switch to direct input"
-msgstr ""
+msgstr "Växla till direkt inmatning"
 
 #: engine/table.py:765 engine/table.py:829
 msgid "Table"
@@ -124,7 +124,7 @@ msgstr "Tabell"
 
 #: engine/table.py:766
 msgid "Switch to table input"
-msgstr ""
+msgstr "Växla till tabellbaserad inmatning"
 
 #: engine/table.py:774
 msgid "Input mode"
@@ -132,7 +132,7 @@ msgstr "Inmatningsläge"
 
 #: engine/table.py:775
 msgid "Switch Input mode"
-msgstr "Ändra inmatningsläge"
+msgstr "Växla inmatningsläge"
 
 #. Translators: This is the mode to use half width letters
 #. while in “Table input” mode.
@@ -145,11 +145,11 @@ msgstr "Ändra inmatningsläge"
 #: engine/table.py:785 engine/table.py:807 setup/main.py:491 setup/main.py:536
 #: setup/main.py:581 setup/main.py:627
 msgid "Half"
-msgstr ""
+msgstr "Halv"
 
 #: engine/table.py:786
 msgid "Switch to halfwidth letters"
-msgstr ""
+msgstr "Växla till bokstäver med halv bredd"
 
 #. Translators: This is the mode to use full width letters
 #. while in “Table input” mode.
@@ -166,95 +166,95 @@ msgstr "_Fullständig"
 
 #: engine/table.py:792
 msgid "Switch to fullwidth letters"
-msgstr ""
+msgstr "Växla till bokstäver med hel bredd"
 
 #: engine/table.py:796 setup/main.py:1218
 msgid "Letter width"
-msgstr ""
+msgstr "Bokstavsbredd"
 
 #: engine/table.py:797
 msgid "Switch letter width"
-msgstr ""
+msgstr "Växla bokstavsbredd"
 
 #: engine/table.py:808
 msgid "Switch to halfwidth punctuation"
-msgstr ""
+msgstr "Växla till skiljetecken med halv bredd"
 
 #: engine/table.py:814
 msgid "Switch to fullwidth punctuation"
-msgstr ""
+msgstr "Växla till skiljetecken med hel bredd"
 
 #: engine/table.py:818 setup/main.py:1219
 msgid "Punctuation width"
-msgstr ""
+msgstr "Skiljeteckensbredd"
 
 #: engine/table.py:819
 msgid "Switch punctuation width"
-msgstr ""
+msgstr "Växla skiljeteckensbredd"
 
 #: engine/table.py:830
 msgid "Switch to table mode"
-msgstr ""
+msgstr "Växla till tabelläge"
 
 #: engine/table.py:835
 msgid "Pinyin"
-msgstr ""
+msgstr "Pinyin"
 
 #: engine/table.py:836
 msgid "Switch to pinyin mode"
-msgstr ""
+msgstr "Växla till Pinyin-läge"
 
 #: engine/table.py:840 setup/main.py:1220
 msgid "Pinyin mode"
-msgstr ""
+msgstr "Pinyin-läge"
 
 #: engine/table.py:841
 msgid "Switch pinyin mode"
-msgstr "Ändra inmatningsläge"
+msgstr "Växla Pinyin-läge"
 
 #: engine/table.py:851
 msgid "Suggestion disabled"
-msgstr ""
+msgstr "Förslag inaktiverade"
 
 #: engine/table.py:852 engine/table.py:858
 msgid "Switch to suggestion mode"
-msgstr ""
+msgstr "Växla till förslagsläge"
 
 #: engine/table.py:857
 msgid "Suggestion enabled"
-msgstr ""
+msgstr "Förslag aktiverade"
 
 #: engine/table.py:862 setup/main.py:1221
 msgid "Suggestion mode"
-msgstr ""
+msgstr "Förslagsläge"
 
 #: engine/table.py:863
 msgid "Switch suggestion mode"
-msgstr ""
+msgstr "Växla förslagsläge"
 
 #: engine/table.py:873
 msgid "Multiple character match"
-msgstr ""
+msgstr "Matchning av flera tecken"
 
 #: engine/table.py:875
 msgid "Switch to matching multiple characters at once"
-msgstr ""
+msgstr "Växla till matchning av flera tecken samtidigt"
 
 #: engine/table.py:880
 msgid "Single character match"
-msgstr ""
+msgstr "Matchning av enstaka tecken"
 
 #: engine/table.py:882
 msgid "Switch to matching only single characters"
-msgstr ""
+msgstr "Växla till matchning av endast enstaka tecken"
 
 #: engine/table.py:886 setup/main.py:1222
 msgid "Onechar mode"
-msgstr ""
+msgstr "Enteckensläge"
 
 #: engine/table.py:887
 msgid "Switch onechar mode"
-msgstr ""
+msgstr "Växla enteckensläge"
 
 #: engine/table.py:897 setup/main.py:984
 msgid "Normal"
@@ -265,20 +265,25 @@ msgid ""
 "Switch to normal commit mode (automatic commits go into the preedit instead "
 "of into the application. This enables automatic definitions of new shortcuts)"
 msgstr ""
+"Växla till normalt bekräftelseläge (automatiska bekräftelser infogas i "
+"förredigeringstexten i stället för i programmet. Detta gör det möjligt att "
+"automatiskt skapa nya genvägar)"
 
 #: engine/table.py:909
 msgid ""
 "Switch to direct commit mode (automatic commits go directly into the "
 "application)"
 msgstr ""
+"Växla till direkt bekräftelseläge (automatiska bekräftelser infogas direkt i "
+"programmet)"
 
 #: engine/table.py:914 setup/main.py:1223
 msgid "Autocommit mode"
-msgstr ""
+msgstr "Automatiskt bekräftelseläge"
 
 #: engine/table.py:915
 msgid "Switch autocommit mode"
-msgstr ""
+msgstr "Växla automatiskt bekräftelseläge"
 
 #: engine/table.py:2947
 msgid "Setup"
@@ -287,7 +292,7 @@ msgstr "Inställning"
 #: engine/table.py:2950
 #, python-format
 msgid "Configure ibus-table “%(engine-name)s”"
-msgstr ""
+msgstr "Konfigurera ibus-table ”%(engine-name)s”"
 
 #. Translators: This is used in the title bar of a dialog window
 #. requesting that the user types a key to be used as a new
@@ -316,7 +321,7 @@ msgstr "Dialogen stängs när tangenten släpps"
 
 #: engine/it_util.py:1146
 msgid "Table input method for IBus."
-msgstr ""
+msgstr "Tabellbaserad inmatningsmetod för IBus."
 
 #. Translators: put your names here, one name per line.
 #: engine/it_util.py:1168
@@ -343,11 +348,11 @@ msgstr "_Avbryt"
 
 #: org.freedesktop.ibus.engine.table.metainfo.xml.in:6
 msgid "Ibus Table"
-msgstr ""
+msgstr "IBus Table"
 
 #: org.freedesktop.ibus.engine.table.metainfo.xml.in:7
 msgid "Table based input method"
-msgstr ""
+msgstr "Tabellbaserad inmatningsmetod"
 
 #: org.freedesktop.ibus.engine.table.metainfo.xml.in:9
 msgid ""
@@ -355,6 +360,9 @@ msgid ""
 "Mostly it is used for Chinese input methods such as ZhengMa, WuBi, ErBi, "
 "CangJie, …. But some tables for other languages are available as well."
 msgstr ""
+"IBus-table är ett ramverk för tabellbaserade inmatningsmetoder. Det används "
+"främst för kinesiska inmatningsmetoder som ZhengMa, WuBi, ErBi och CangJie. "
+"Det finns även tabeller för andra språk."
 
 #: setup/ibus-setup-table.desktop.in.in:2
 msgid "IBus Table Preferences"
@@ -362,19 +370,19 @@ msgstr "IBus-inställningar"
 
 #: setup/ibus-setup-table.desktop.in.in:3
 msgid "Set IBus Table Options"
-msgstr ""
+msgstr "Ange alternativ för IBus Table"
 
 #: setup/main.py:134
 msgid "Initial state"
-msgstr ""
+msgstr "Startläge"
 
 #: setup/main.py:135
 msgid "Direct input"
-msgstr ""
+msgstr "Direkt inmatning"
 
 #: setup/main.py:136
 msgid "Table input"
-msgstr ""
+msgstr "Tabellbaserad inmatning"
 
 #: setup/main.py:146
 msgid "Preferences"
@@ -442,6 +450,12 @@ msgid ""
 "characters just get passed to the application. But some conversion between "
 "fullwidth and halfwidth may still happen in direct input mode."
 msgstr ""
+"Om det senast använda inmatningsläget ska kommas ihåg, eller om ibus-table "
+"som standard ska starta i ”Tabelläge” efter omstart. Det finns två "
+"inmatningslägen: ”Tabellbaserad inmatning” innebär att inmatningsmetoden är "
+"aktiv. ”Direkt inmatning” fungerar nästan som om inmatningsmetoden vore "
+"avstängd; de flesta tecken skickas direkt till programmet. Viss konvertering "
+"mellan hel- och halvbredd kan dock fortfarande ske i direkt inmatningsläge."
 
 #: setup/main.py:388
 msgid "No"
@@ -455,7 +469,7 @@ msgstr "Ja"
 #. Chinese which should be preferred.
 #: setup/main.py:414
 msgid "Chinese mode:"
-msgstr ""
+msgstr "Kinesiskt läge:"
 
 #. Translators: A tooltip for the label of the combobox to
 #. choose which variant of Chinese should be preferred.
@@ -472,26 +486,36 @@ msgid ""
 "matches without any particular filtering on traditional\n"
 "versus simplified Chinese."
 msgstr ""
+"”Förenklad kinesiska” visar endast tecken \n"
+"som används i förenklad kinesiska. ”Traditionell kinesiska”\n"
+"visar endast tecken som används i traditionell kinesiska.\n"
+"”Förenklad kinesiska före traditionell” visar alla\n"
+"tecken men placerar tecken i förenklad kinesiska högre\n"
+"upp i förslagslistan. ”Traditionell kinesiska före\n"
+"förenklad” placerar tecken i traditionell kinesiska högre\n"
+"upp i förslagslistan. ”Alla tecken” visar alla\n"
+"matchningar utan att filtrera mellan traditionell\n"
+"och förenklad kinesiska."
 
 #. Translators: This is the setting to use both
 #. simplified and traditional Chinese but prefer
 #. simplified Chinese
 #: setup/main.py:443
 msgid "Simplified Chinese before traditional"
-msgstr ""
+msgstr "Förenklad kinesiska före traditionell"
 
 #. Translators: This is the setting to use both
 #. simplified and traditional Chinese but prefer
 #. traditional Chinese
 #: setup/main.py:448
 msgid "Traditional Chinese before simplified"
-msgstr ""
+msgstr "Traditionell kinesiska före förenklad"
 
 #. Translators: A combobox to choose the letter width
 #. while in “Table input” mode.
 #: setup/main.py:479
 msgid "Table input letter width:"
-msgstr ""
+msgstr "Bokstavsbredd vid tabellbaserad inmatning:"
 
 #. Translators: A tooltip for the label of the combobox to
 #. choose the letter width while in “Table input” mode.
@@ -500,12 +524,14 @@ msgid ""
 "Whether to use fullwidth or halfwidth\n"
 "letters in table input mode."
 msgstr ""
+"Om bokstäver med hel eller halv bredd ska användas\n"
+"i tabellbaserat inmatningsläge."
 
 #. Translators: A combobox to choose the punctuation width
 #. while in “Table input” mode.
 #: setup/main.py:523
 msgid "Table input punctuation width:"
-msgstr ""
+msgstr "Skiljeteckensbredd vid tabellbaserad inmatning:"
 
 #. Translators: A tooltip for the label of the combobox to
 #. choose the punctuation width while in “Table input” mode.
@@ -514,12 +540,14 @@ msgid ""
 "Whether to use fullwidth or halfwidth\n"
 "punctuation in table input mode."
 msgstr ""
+"Om skiljetecken med hel eller halv bredd ska användas\n"
+"i tabellbaserat inmatningsläge."
 
 #. Translators: A combobox to choose the letter width
 #. while in “Direct input” mode.
 #: setup/main.py:569
 msgid "Direct input letter width:"
-msgstr ""
+msgstr "Bokstavsbredd vid direkt inmatning:"
 
 #. Translators: A tooltip for the label of the combobox to
 #. choose the letter width while in “Direct input” mode.
@@ -528,12 +556,14 @@ msgid ""
 "Whether to use fullwidth or halfwidth\n"
 "letters in direct input mode."
 msgstr ""
+"Om bokstäver med hel eller halv bredd ska användas\n"
+"i direkt inmatningsläge."
 
 #. Translators: A combobox to choose the punctuation width
 #. while in “Direct input” mode.
 #: setup/main.py:614
 msgid "Direct input punctuation width:"
-msgstr ""
+msgstr "Skiljeteckensbredd vid direkt inmatning:"
 
 #. Translators: A tooltip for the label of the combobox to
 #. choose the punctuation width while in “Direct input” mode.
@@ -542,10 +572,12 @@ msgid ""
 "Whether to use fullwidth or halfwidth\n"
 "punctuation in direct input mode."
 msgstr ""
+"Om skiljetecken med hel eller halv bredd ska användas\n"
+"i direkt inmatningsläge."
 
 #: setup/main.py:658
 msgid "Candidate list"
-msgstr ""
+msgstr "Förslagslista"
 
 #. Translators: A combobox to choose whether
 #. a candidate list should be shown or hidden.
@@ -555,7 +587,7 @@ msgstr ""
 #. the candidate lists is better.
 #: setup/main.py:673
 msgid "Show candidate list"
-msgstr ""
+msgstr "Visa förslagslista"
 
 #. Translit: A tooltip for the label of the combobox to
 #. choose whether a candidate list should be shown or
@@ -568,6 +600,11 @@ msgid ""
 "input methods like the Russian “translit”, hiding the\n"
 "candidate lists is better."
 msgstr ""
+"Om förslagslistor ska visas eller döljas.\n"
+"För kinesiska inmatningsmetoder vill man oftast visa\n"
+"förslagslistan. För vissa inmatningsmetoder för andra\n"
+"språk, till exempel den ryska ”translit”, är det bättre\n"
+"att dölja förslagslistan."
 
 #. Translators: A combobox to choose whether the candidate
 #. window should be drawn horizontally or vertically.
@@ -583,6 +620,8 @@ msgid ""
 "Whether the lookup table showing the candidates\n"
 "should be vertical or horizontal."
 msgstr ""
+"Om uppslagstabellen med förslag ska visas\n"
+"vertikalt eller horisontellt."
 
 #: setup/main.py:708
 msgid "Horizontal"
@@ -612,6 +651,10 @@ msgid ""
 "pages in the lookup table using the page up/down\n"
 "keys or the arrow up/down keys."
 msgstr ""
+"Det maximala antalet förslag på\n"
+"varje sida i uppslagstabellen. Du kan byta\n"
+"sida i uppslagstabellen med tangenterna Page Up/Page Down\n"
+"eller upp-/ nedpilarna."
 
 #: setup/main.py:765
 msgid "Current key bindings:"
@@ -660,13 +703,15 @@ msgstr "Ställ in standardtangentbindningar för alla kommandon"
 #. to how often the candidates are used.
 #: setup/main.py:860
 msgid "Dynamic adjust"
-msgstr ""
+msgstr "Dynamisk anpassning"
 
 #: setup/main.py:862
 msgid ""
 "Here you can choose whether the order of the candidates is dynamically "
 "adjusted according to how often the candidates are used."
 msgstr ""
+"Här kan du välja om förslagens ordning ska anpassas dynamiskt efter hur ofta "
+"de används."
 
 #: setup/main.py:874
 msgid "Delete all learned data"
@@ -676,7 +721,7 @@ msgstr "Ta bort inlärd data"
 #. character candidates should be shown.
 #: setup/main.py:898
 msgid "Compose:"
-msgstr "Komponera"
+msgstr "Komponera:"
 
 #. Translators: A tooltip for label of the combobox to
 #. choose whether only single character candidates should
@@ -688,14 +733,18 @@ msgid ""
 "set to “Phrase” candidates consisting of\n"
 "several characters may be shown."
 msgstr ""
+"Om detta är inställt på ”Enstaka tecken” visas endast\n"
+"förslag med ett tecken. Om det är inställt på\n"
+"”Fras” kan förslag som består av flera\n"
+"tecken visas."
 
 #: setup/main.py:910
 msgid "Phrase"
-msgstr ""
+msgstr "Fras"
 
 #: setup/main.py:911
 msgid "Single Char"
-msgstr ""
+msgstr "Enstaka tecken"
 
 #. Translators: A combobox to choose whether the first
 #. candidate will be automatically selected during typing.
@@ -719,12 +768,22 @@ msgid ""
 "   (Mostly needed for non-Chinese input methods like\n"
 "   the Russian “translit”)"
 msgstr ""
+"Om detta är inställt på ”Ja” sker följande:\n"
+"1) När du trycker på Retur bekräftas \n"
+"   förslaget följt av en radbrytning.\n"
+"2) När du trycker på Tabb bekräftas förslaget.\n"
+"3) När du bekräftar med en bekräftelsetangent infogas\n"
+"   förslaget följt av ett blanksteg.\n"
+"4) Om nästa tecken inte matchar något förslag bekräftas\n"
+"   det första förslaget från föregående matchning.\n"
+"   (Behövs främst för inmatningsmetoder för andra språk,\n"
+"   till exempel den ryska ”translit”.)"
 
 #. Translators: A combobox to choose whether automatic
 #. commits go into the preëdit or into the application
 #: setup/main.py:967
 msgid "Autocommit mode:"
-msgstr ""
+msgstr "Automatiskt bekräftelseläge:"
 
 #. Translators: A tooltip for the label of the combobox to
 #. choose whether automatic commits go into the preëdit or
@@ -741,12 +800,21 @@ msgid ""
 "into the application, “Normal” means they get committed\n"
 "to preedit."
 msgstr ""
+"Bekräftelse med bekräftelsetangenter eller mus\n"
+"skickar alltid texten till programmet. Det här alternativet\n"
+"handlar om ”automatiska” bekräftelser, som kan ske när\n"
+"man fortsätter skriva utan att bekräfta\n"
+"manuellt.\n"
+"Ibland sker sådana automatiska bekräftelser.\n"
+"”Direkt” innebär att de automatiska bekräftelserna skickas direkt\n"
+"till programmet. ”Normalt” innebär att de bekräftas\n"
+"i förredigeringstexten."
 
 #. Translators: A combobox to choose whether only single
 #. character candidates should be shown.
 #: setup/main.py:1012
 msgid "Action when typing invalid character:"
-msgstr ""
+msgstr "Åtgärd när ett ogiltigt tecken skrivs:"
 
 #. Translators: A tooltip for label of the combobox to
 #. choose whether only single character candidates should
@@ -761,20 +829,26 @@ msgid ""
 "character is typed and the character in question is inserted immediately "
 "after the text that results from the options listed above."
 msgstr ""
+"Bestämmer vad som händer när ett tecken som inte ingår bland tabellens "
+"giltiga inmatningstecken skrivs: Med ”Bekräfta aktuellt förslag” infogas det "
+"valda förslaget. Med ”Bekräfta skrivna tangenter” infogas i stället de "
+"tecken som har skrivits under förslagsvalet. I båda fallen avslutas "
+"förslagsvalet när ett ogiltigt tecken skrivs, och tecknet infogas direkt "
+"efter texten som skapas av alternativen ovan."
 
 #: setup/main.py:1030
 msgid "Commit current candidate"
-msgstr ""
+msgstr "Bekräfta aktuellt förslag"
 
 #: setup/main.py:1032
 msgid "Commit typed keys"
-msgstr ""
+msgstr "Bekräfta skrivna tangenter"
 
 #. Translators: A combobox to choose whether a wildcard
 #. should be automatically appended to the input.
 #: setup/main.py:1057
 msgid "Auto wildcard"
-msgstr ""
+msgstr "Automatiskt jokertecken"
 
 #. Translators: A tooltip for the label of the combobox to
 #. choose whether a wildcard should be automatically
@@ -784,12 +858,14 @@ msgid ""
 "If yes, a multi wildcard will be automatically\n"
 "appended to the end of the input string."
 msgstr ""
+"Om aktiverat läggs ett jokertecken för flera tecken\n"
+"automatiskt till i slutet av inmatningssträngen."
 
 #. Translators: This single character is a placeholder
 #. to match a any single character
 #: setup/main.py:1079
 msgid "Single wildcard character:"
-msgstr ""
+msgstr "Jokertecken för ett tecken:"
 
 #. Translators: This is a tooltip for the label of the
 #. entry where one can choose the wildcard to match a
@@ -799,12 +875,14 @@ msgid ""
 "The wildcard to match any single character.\n"
 "Type RETURN or ENTER to confirm after changing the wildcard."
 msgstr ""
+"Jokertecknet som matchar ett valfritt enskilt tecken.\n"
+"Tryck på Retur för att bekräfta när du har ändrat jokertecknet."
 
 #. Translators: This single character is a placeholder
 #. to match any number of characters
 #: setup/main.py:1105
 msgid "Multi wildcard character:"
-msgstr ""
+msgstr "Jokertecken för flera tecken:"
 
 #. Translators: This is a tooltip for the label of the
 #. entry where one can choose the wildcard character to
@@ -814,19 +892,21 @@ msgid ""
 "The wildcard used to match any number of characters.\n"
 "Type RETURN or ENTER to confirm after changing the wildcard."
 msgstr ""
+"Jokertecknet som matchar valfritt antal tecken.\n"
+"Tryck på Retur för att bekräfta när du har ändrat jokertecknet."
 
 #. Translators: A combobox to choose whether
 #. the color scheme for a dark theme should be used.
 #: setup/main.py:1130
 msgid "Use dark theme"
-msgstr ""
+msgstr "Använd mörkt tema"
 
 #. Translators: A tooltip for the label of the combobox to
 #. choose whether the color scheme for a dark theme should
 #. be used.
 #: setup/main.py:1135
 msgid "If yes, the color scheme for a dark theme will be used."
-msgstr ""
+msgstr "Om aktiverat används färgschemat för mörkt tema."
 
 #. Translators: A checkbox where one can choose whether a
 #. sound is played on error
@@ -914,13 +994,13 @@ msgstr "Ta bort den valda tangentbindningen"
 #. the selected key binding up (higher in priority).
 #: setup/main.py:2224
 msgid "Move key binding up"
-msgstr ""
+msgstr "Flytta tangentbindningen uppåt"
 
 #. Translators: This is a tooltip for the button to move
 #. the selected key binding down (lower in priority).
 #: setup/main.py:2232
 msgid "Move key binding down"
-msgstr ""
+msgstr "Flytta tangentbindningen nedåt"
 
 #. Translators: This is the text in the centre of a small
 #. dialog window, trying to confirm whether the user is

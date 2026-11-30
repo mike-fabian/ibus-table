@@ -9,8 +9,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: https://github.com/mike-fabian/ibus-table/issues\n"
 "POT-Creation-Date: 2026-11-10 09:46+0100\n"
-"PO-Revision-Date: 2026-11-30 11:50+0000\n"
-"Last-Translator: Daniel Nylander <po@danielnylander.se>\n"
+"PO-Revision-Date: 2026-11-30 14:31+0000\n"
+"Last-Translator: Luna Jernberg <droidbittin@gmail.com>\n"
 "Language-Team: Swedish <https://translate.fedoraproject.org/projects/ibus-"
 "table/app/sv/>\n"
 "Language: sv\n"
@@ -162,7 +162,7 @@ msgstr "Växla till bokstäver med halv bredd"
 #: engine/table.py:791 engine/table.py:813 setup/main.py:495 setup/main.py:540
 #: setup/main.py:585 setup/main.py:631
 msgid "Full"
-msgstr "_Fullständig"
+msgstr "Fullständiga"
 
 #: engine/table.py:792
 msgid "Switch to fullwidth letters"
@@ -366,7 +366,7 @@ msgstr ""
 
 #: setup/ibus-setup-table.desktop.in.in:2
 msgid "IBus Table Preferences"
-msgstr "IBus-inställningar"
+msgstr "IBus tabell inställningar"
 
 #: setup/ibus-setup-table.desktop.in.in:3
 msgid "Set IBus Table Options"
@@ -678,7 +678,7 @@ msgstr "Redigera snabbtangenter för det markerade kommandot"
 
 #: setup/main.py:824 setup/main.py:2237
 msgid "Set to default"
-msgstr "Ange som standard"
+msgstr "Ställ in som standard"
 
 #. Translators: A tooltip for the button to set
 #. the default key bindings for the selected command.
@@ -966,8 +966,8 @@ msgid ""
 "Do you really want to delete all data learned from typing and selecting "
 "candidates?"
 msgstr ""
-"Vill du verkligen ta bort alla språkdata, inlärd från att skriva eller läsa "
-"filer?"
+"Vill du verkligen radera all data som har samlats in genom att du skriver "
+"och väljer förslag?"
 
 #: setup/main.py:1921
 msgid "Select .wav sound file:"

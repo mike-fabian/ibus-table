@@ -1017,4 +1017,4 @@ msgstr ""
 
 #: setup/main.py:3136
 msgid "ibus is not running."
-msgstr "ibus kör inte."
+msgstr "ibus körs inte."
